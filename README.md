@@ -1,12 +1,12 @@
-AWS Three-Tier Web Application Infrastructure Implementation
+**AWS Three-Tier Web Application Infrastructure Implementation**
 
-Project Overview
+**Project Overview**
 
 This project demonstrates the design and implementation of a secure and scalable web application hosting environment on Amazon Web Services (AWS).
 
 The project follows a simulated business requirement in which a company wants to migrate its existing website and database infrastructure to AWS.
 
-Business Requirements
+**Business Requirements**
 
 - Host an existing web application on AWS.
 - Make the application accessible through a public domain.
@@ -15,7 +15,7 @@ Business Requirements
 - Configure infrastructure monitoring.
 - Establish database backup and recovery.
 
-AWS Services Used
+**AWS Services Used**
 
 Service| Purpose
 Amazon VPC| Network isolation
@@ -31,12 +31,12 @@ Amazon CloudWatch| Monitoring and alerting
 Amazon Route 53| DNS management
 AWS Certificate Manager| SSL/TLS certificates
 
-Architecture
+**Architecture**
 
 <img width="1536" height="1024" alt="AWS Three-Tier Architecture Infographic" src="https://github.com/user-attachments/assets/bd6c4679-195f-407c-a650-84b33b0bf1d6" />
 
 
-Implementation Phases
+**Implementation Phases**
 
 1. Customer requirement gathering.
 2. Business and technical requirement documentation.
@@ -50,7 +50,7 @@ Implementation Phases
 10. CloudWatch monitoring and backup.
 11. Application testing and documentation.
 
-Security Considerations
+**Security Considerations**
 
 - Database deployed without public accessibility.
 - Security groups configured using least privilege.
@@ -58,7 +58,7 @@ Security Considerations
 - HTTPS enabled for application access.
 - Monitoring and backup procedures established.
 
-Testing
+**Testing**
 
 Document actual results for:
 
@@ -69,16 +69,13 @@ Document actual results for:
 - CloudWatch alarms.
 - Database backup and restoration.
 
-Project Status
 
-Hands-on portfolio project. Implementation status and test results are documented phase by phase.
+****Author**
 
-Author
-
-Nithiya Ananthi
+**Nithiya Ananthi****
 
 AWS Cloud Computing Trainer | AWS Infrastructure Implementation
 
-Disclaimer
+**Disclaimer**
 
 This is a simulated customer business scenario developed as a hands-on AWS portfolio project. It does not represent a paid customer deployment.
